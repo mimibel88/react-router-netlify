@@ -1,0 +1,36 @@
+ /* Style navigation bar */
+ .navbar {
+   background-color: #333333;
+   padding: 1rem;
+ }
+
+ /* Arrange navigation links using Flexbox */
+ .navbar ul {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 2rem;
+   list-style: none;
+   margin: 0;
+   padding: 0;
+ }
+
+ /* Style navigation links */
+ .navbar a {
+   color: #ffd700;
+   text-decoration: none;
+   font-size: 1.2rem;
+   font-weight: bold;
+ }
+
+ /* Add hover effect */
+ .navbar a:hover {
+   color: white;
+ }
+
+ /* Style page headings */
+ h1 {
+   text-align: center;
+   color: #333333;
+   margin-top: 3rem;
+ }
